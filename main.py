@@ -94,9 +94,10 @@ def ch(b,w,nc):
  mv,cp=gn(b,w)
  if len(mv)==1:return mv[0]
  bm=mv[0];N[0]=0
+ if len(T)>200000:T.clear()
  n=sum(1 for p in b if p)
  LIM=16000 if n>=16 else 22000 if n>=10 else 32000
- for d in range(1,11):
+ for d in range(1,11 if n>=10 else 10):
   mv.sort(key=lambda m:m!=bm)
   try:
    a=-99999
