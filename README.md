@@ -1,11 +1,15 @@
-# tiny-checkers-01
+# Tiny Checkers
 
-A checkers engine in 4 KB of Python for the make.fun tiny-checkers-01 gauntlet.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/akun-kerja/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/akun-kerja/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-It plays through the env at MAKEFUN_ENV_URL and searches with alpha-beta,
-a transposition table, killer and history move ordering, capture extension,
-and a material + piece-square evaluation (man 100, king 170). The search
-runs to a fixed node budget that grows as pieces leave the board (16k nodes
-with 16+ pieces, 22k with 10-15, 32k with 9 or fewer), so it is fully
-deterministic: no clock, no unseeded randomness. It speaks the env's
-protocol exactly like the kit starter (POST /game, POST /move).
+Entry for the [tiny-checkers-01 bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201): a checkers engine in 4 KB of Python, alpha-beta negamax with a transposition table and an adaptive node budget of 16k/22k/32k, local practice Elo ~1297.
+
+Run it against the trial env (it plays every game, then exits):
+
+`MAKEFUN_ENV_URL=<env url> python3 main.py`
+
+Referral code: kajzbdrj
+
+License: MIT
